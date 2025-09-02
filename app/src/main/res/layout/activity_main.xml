@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Pilbild -->
+        <ImageView
+            android:id="@+id/ivArrow"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:src="@mipmap/ic_launcher"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- SeekBar för threshold -->
+        <SeekBar
+            android:id="@+id/seekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Knapp för manuell rotation -->
+        <Button
+            android:id="@+id/btnChangeColor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rotate Arrow"
+            android:layout_gravity="center"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Switch för att aktivera/inaktivera gyroskop -->
+        <Switch
+            android:id="@+id/switchSensor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enable Gyroscope"
+            android:checked="true"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- TextView för accelerometer -->
+        <TextView
+            android:id="@+id/tvAccel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accel data"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:background="#EFEFEF"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- TextView för gyroskop -->
+        <TextView
+            android:id="@+id/tvGyro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gyro data"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:background="#EFEFEF"
+            android:layout_marginBottom="16dp"/>
+
+    </LinearLayout>
+</ScrollView>

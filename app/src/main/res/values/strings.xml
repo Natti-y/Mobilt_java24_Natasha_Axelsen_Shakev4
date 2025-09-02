@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyApplication</string>
+    <string name="accelerometer_label">Accelerometer data</string>
+    <string name="gyroscope_label">Gyroscope data</string>
+    <string name="arrow_desc">Arrow image</string>
+    <string name="seek_value_initial">SeekBar value: 0</string>
+    <string name="seek_value">SeekBar value: %1$d</string>
+    <string name="btn_change_color">Change Color</string>
+</resources>
